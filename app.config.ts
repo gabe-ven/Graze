@@ -1,8 +1,8 @@
 import { ExpoConfig } from 'expo/config';
 
 const config: ExpoConfig = {
-  name: 'Aggie Rounds',
-  slug: 'aggie-rounds',
+  name: 'Graze',
+  slug: 'graze',
   version: '1.0.0',
   orientation: 'portrait',
   icon: './assets/icon.png',
@@ -15,12 +15,12 @@ const config: ExpoConfig = {
   },
   ios: {
     supportsTablet: false,
-    bundleIdentifier: 'com.gabrielvenezia.aggierounds',
+    bundleIdentifier: 'com.gabrielvenezia.graze',
     infoPlist: {
       NSLocationWhenInUseUsageDescription:
-        'Aggie Rounds shows nearby bike racks on the map.',
+        'Graze shows nearby bike racks on the map.',
       NSLocationAlwaysAndWhenInUseUsageDescription:
-        'Aggie Rounds shows nearby bike racks on the map.',
+        'Graze shows nearby bike racks on the map.',
     },
   },
   android: {
@@ -28,7 +28,7 @@ const config: ExpoConfig = {
       foregroundImage: './assets/adaptive-icon.png',
       backgroundColor: '#0d1117',
     },
-    package: 'com.gabrielvenezia.aggierounds',
+    package: 'com.gabrielvenezia.graze',
     permissions: [
       'android.permission.ACCESS_FINE_LOCATION',
       'android.permission.ACCESS_COARSE_LOCATION',
